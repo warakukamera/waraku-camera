@@ -24,8 +24,8 @@
     <a href="../index.html">HOME</a>
     <a href="../カメラ/index.html">カメラ</a>
     <a href="../旅行記/index.html">旅行記</a>
-    <a href="../古物・機械/index.html">古物・機械</a>
-    <a href="index.html">雑記</a>
+    <a href="..index.html">古物・機械</a>
+    <a href="../雑記/index.html">雑記</a>
 </nav>
 
 <main>
@@ -39,8 +39,6 @@
     <p>
         
     </p>
-
-
 
     <p>
         <a href="index.html">← 古物・機械の記事一覧へ戻る</a>

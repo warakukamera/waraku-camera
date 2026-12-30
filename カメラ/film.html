@@ -18,6 +18,10 @@
 <link rel="shortcut icon" type="image/png" href="../favicon.png">
 </head>
 
+<button id="backToTop" title="ページの先頭へ" aria-label="ページの先頭へ">
+    ↑
+</button>
+
 <body>
 
 <header>
@@ -144,6 +148,27 @@
 <footer>
     2026 和楽カメラ
 </footer>
+
+<script>
+const backToTop = document.getElementById("backToTop");
+
+// スクロール量に応じて表示・非表示
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        backToTop.classList.add("show");
+    } else {
+        backToTop.classList.remove("show");
+    }
+});
+
+// クリックでページ最上部へ
+backToTop.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
 
 </body>
 
